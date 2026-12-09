@@ -1,17 +1,18 @@
 # Public base URL for this site. No trailing slash.
-# Placeholder until you publish. Then replace https://example.com everywhere.
+# Live GitHub Pages origin for the project site (repo thmsdng/enlist-iq).
 #
 # Static HTML cannot share one variable across files, so this file is the
-# checklist. Search the project for https://example.com and update each hit:
+# checklist. The same origin is copied into every absolute URL:
 #   base-url.txt          (this file)
 #   robots.txt            (Sitemap directive — must be an absolute URL)
 #   sitemap.xml           (every <loc>)
 #   index.html            (canonical, og:url, og:image, twitter:image, JSON-LD)
 #   support.html          (canonical, og:url, og:image, twitter:image, JSON-LD)
 #   privacy.html          (canonical, og:url, og:image, twitter:image, JSON-LD)
+#   llms.txt              (on-site links)
 #
-# If the site lives on a subpath, include it:
-#   https://username.github.io/enlist-iq
-# Do not add a trailing slash. Page links inside the HTML stay relative.
+# Homepage URLs add a trailing slash (https://thmsdng.github.io/enlist-iq/).
+# Other files do not. In-page asset and page links stay relative so they
+# resolve under the /enlist-iq/ subpath.
 
-https://example.com
+https://thmsdng.github.io/enlist-iq

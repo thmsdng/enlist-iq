@@ -4,13 +4,15 @@ Static website for the iOS app **Enlist IQ: ASVAB & Boot Camp** (subtitle “Pra
 
 The pages are plain HTML, one CSS file, and optimized images. There is no build step, no framework, no server, and no analytics. Open `index.html` in a browser, or host the folder as-is.
 
-Relative links are used for every on-site page, stylesheet, and image, so the same files work at a domain root or a subpath such as `https://username.github.io/enlist-iq/`.
+Relative links are used for every on-site page, stylesheet, and image, so they resolve under the GitHub Pages project path `/enlist-iq/`.
 
-## Before you publish: set the real URL
+The live site is **https://thmsdng.github.io/enlist-iq/** from the public repo [thmsdng/enlist-iq](https://github.com/thmsdng/enlist-iq).
 
-Absolute URLs are required in the sitemap, `robots.txt`, canonical links, Open Graph tags, and JSON-LD. They currently use the placeholder **`https://example.com`** (no trailing slash).
+## Base URL
 
-`base-url.txt` is the checklist. Static files cannot share one variable, so the same placeholder is copied into each file that needs an absolute URL. After the site has a public address, search the project for `https://example.com` and replace it in:
+Absolute URLs (sitemap, `robots.txt`, canonical links, Open Graph, JSON-LD, and `llms.txt`) use **`https://thmsdng.github.io/enlist-iq`** with no trailing slash. The homepage itself is `https://thmsdng.github.io/enlist-iq/` because GitHub Pages serves the project folder with a trailing slash.
+
+`base-url.txt` is the checklist. Static files cannot share one variable, so that origin is copied into:
 
 | File | What to update |
 | --- | --- |
@@ -20,31 +22,23 @@ Absolute URLs are required in the sitemap, `robots.txt`, canonical links, Open G
 | `index.html` | `canonical`, `og:url`, `og:image`, `twitter:image`, and the JSON-LD `url` / `image` / `screenshot` fields |
 | `support.html` | `canonical`, `og:url`, `og:image`, `twitter:image`, and JSON-LD `url` fields |
 | `privacy.html` | `canonical`, `og:url`, `og:image`, `twitter:image`, and JSON-LD `url` fields |
+| `llms.txt` | On-site links |
 
-Rules:
+In-page links stay relative (`support.html`, `css/styles.css`, `images/icon.webp`). Do not switch them to root paths like `/support.html`, or the `/enlist-iq/` subpath will break.
 
-- No trailing slash. Use `https://enlist-iq.pages.dev`, not `https://enlist-iq.pages.dev/`.
-- If the host serves the site from a subpath, include that path: `https://username.github.io/enlist-iq`.
-- Leave in-page links relative (`support.html`, `css/styles.css`, `images/icon.webp`). Do not switch them to root paths like `/support.html`, or a project-site subpath will break.
-- Page paths in the sitemap stay as they are: `/`, `/support.html`, and `/privacy.html`, each prefixed with the base URL.
+A custom domain can be added later. When you do, replace `https://thmsdng.github.io/enlist-iq` in the files above. Do not add a trailing slash to the base.
 
-A custom domain can be added later at the host. When you do, replace `https://example.com` again with the new origin.
+## GitHub Pages
 
-## Publish on GitHub Pages (free)
+This site is published from [thmsdng/enlist-iq](https://github.com/thmsdng/enlist-iq), branch `main`, folder `/` (root). `.nojekyll` is in the root so Pages serves the files directly and does not run Jekyll.
 
-GitHub Pages is free for a **public** repository. A private user repository needs a paid plan, so use a public repo if the goal is $0.
+Pages settings, if you need to turn the site on again:
 
-1. Create a public GitHub repository and push this project, including the branch you want to publish (usually `main`).
-2. On GitHub, open the repository **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Set the branch to `main` and the folder to **`/ (root)`**. Save.
-5. Wait for the Pages deployment to finish. GitHub shows the URL at the top of the Pages settings.
-   - A repository named `username.github.io` is served at `https://username.github.io/`.
-   - Any other repository name is served at `https://username.github.io/<repository>/`.
-6. Copy that URL **without** a trailing slash and replace `https://example.com` as described above. Commit and push. Pages will redeploy.
-7. `.nojekyll` is already in the root so Pages serves the files directly and does not run Jekyll.
+1. Open the repository **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Set the branch to `main` and the folder to **`/ (root)`**. Save.
 
-Check `https://<your-url>/`, `support.html`, `privacy.html`, `llms.txt`, `robots.txt`, and `sitemap.xml`.
+The site is `https://thmsdng.github.io/enlist-iq/`. Also check `support.html`, `privacy.html`, `llms.txt`, `robots.txt`, and `sitemap.xml` under that path.
 
 ## Publish on Cloudflare Pages (free)
 
@@ -56,7 +50,7 @@ Check `https://<your-url>/`, `support.html`, `privacy.html`, `llms.txt`, `robots
    - Build command: leave empty
    - Build output directory: `/` (the repository root)
 5. Deploy. Cloudflare assigns an address like `https://<project>.pages.dev`.
-6. Replace `https://example.com` with that address (no trailing slash), commit, and redeploy if the change is not already in the connected branch.
+6. Replace `https://thmsdng.github.io/enlist-iq` with that address (no trailing slash), commit, and redeploy if the change is not already in the connected branch.
 
 Direct Upload is a one-time copy: upload again after you edit the placeholder URL, or connect Git so the next push updates the site.
 
@@ -71,7 +65,7 @@ Render static sites are a CDN. They are not the free web service that sleeps, an
 3. Build command: leave blank.
 4. Publish directory: `.` (the repository root).
 5. Create the site. The URL looks like `https://<name>.onrender.com`.
-6. Replace `https://example.com` with that URL (no trailing slash) and push.
+6. Replace `https://thmsdng.github.io/enlist-iq` with that URL (no trailing slash) and push.
 
 Do **not** add a rewrite that sends every path to `index.html`. `support.html`, `privacy.html`, `llms.txt`, and `sitemap.xml` are real files.
 
@@ -85,7 +79,7 @@ Do **not** add a rewrite that sends every path to `index.html`. `support.html`, 
 2. Framework preset: **Other**.
 3. Build command: leave empty.
 4. Output directory: `.` (or leave the default if it already serves the repository root).
-5. Deploy, then replace `https://example.com` with the `https://<project>.vercel.app` address and redeploy.
+5. Deploy, then replace `https://thmsdng.github.io/enlist-iq` with the `https://<project>.vercel.app` address and redeploy.
 
 ## What’s in the folder
 

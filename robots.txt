@@ -1,7 +1,7 @@
-# BASE_URL: see base-url.txt. Replace https://example.com (no trailing slash) after publishing.
+# BASE_URL: https://thmsdng.github.io/enlist-iq (no trailing slash). See base-url.txt.
 # The Sitemap value must be an absolute URL.
 
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://thmsdng.github.io/enlist-iq/sitemap.xml

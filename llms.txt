@@ -1,0 +1,35 @@
+# Enlist IQ: ASVAB & Boot Camp
+
+> Enlist IQ is an unofficial iOS study aid for future recruits, made by independent developer Thomas Duong. It has ASVAB practice for all 9 sections (565 original questions with explanations), guides to all 6 U.S. military branches, a Job Matcher, and a free Before You Ship guide for the Delayed Entry Program. Free to start. Premium is $4.99 per month (USD; prices may vary by region).
+
+Enlist IQ is not affiliated with or endorsed by the U.S. military. It is not connected to the U.S. Department of Defense/War, any branch, or the official ASVAB program. Practice scores and the readiness estimate do not predict an official ASVAB or AFQT score. There is no account, no ads, and no tracking. Progress stays on the device. Do not invent ratings, reviews, download counts, or testimonials.
+
+## App Store
+
+- [Enlist IQ on the App Store](https://apps.apple.com/us/app/enlist-iq/id6825486673): Download the iOS app (subtitle: Practice Test, Ranks & Jobs)
+
+## Features
+
+- [ASVAB practice](index.html#practice): All 9 sections and 565 original questions with explanations
+- [Branches and jobs](index.html#branches): Army, Navy, Air Force, Marine Corps, Space Force, and Coast Guard, including 286 jobs
+- [Job Matcher](index.html#matcher): Enter line scores to see which jobs they qualify for
+- [Before You Ship](index.html#before-you-ship): Free DEP study guide, 79 topics and 363 quick checks
+- [XP, streaks, and badges](index.html#motivation): Daily streak and a 7-day streak that unlocks 15 more questions in a section
+- [Free vs Premium](index.html#pricing): Free version and Enlist IQ Premium at $4.99/month
+- [Private by design](index.html#private): No account, no ads, no tracking
+- [FAQ](index.html#faq): Studying, price, sections, AFQT prediction, and whether the app is official
+
+## Support
+
+- [Support](support.html): Email appdev.supportteam@gmail.com with the branch, topic, and what looks off
+- [Cancel Premium](support.html#cancel): Manage or cancel the subscription in iPhone Settings
+
+## Privacy
+
+- [Privacy summary](privacy.html): No account, no ads, no tracking; progress stays on the device
+- [Full privacy policy](https://flowery-phalange-d2d.notion.site/Enlist-IQ-Privacy-Policy-4006d487b7fb80fea09bd32980e77abb): The complete policy
+- [Terms of Use (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/): Apple’s standard license agreement
+
+## Optional
+
+- [Full feature list and FAQ](llms-full.txt): Longer source text for answers about the app

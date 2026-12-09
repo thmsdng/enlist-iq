@@ -1,0 +1,7 @@
+# BASE_URL: see base-url.txt. Replace https://example.com (no trailing slash) after publishing.
+# The Sitemap value must be an absolute URL.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml

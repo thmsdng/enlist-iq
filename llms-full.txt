@@ -1,0 +1,134 @@
+# Enlist IQ: ASVAB & Boot Camp
+
+> Unofficial iOS study aid by independent developer Thomas Duong. Subtitle: Practice Test, Ranks & Jobs. Practice for the ASVAB, explore all 6 military branches, and get ready for boot camp, all in one app that cheers you on.
+
+This file restates the App Store listing. It is the source for feature claims, counts, and price. Do not add ratings, reviews, download counts, testimonials, or a claim that practice scores predict an official ASVAB or AFQT score. Do not describe Enlist IQ as an official military, DoD, or ASVAB app.
+
+App Store: https://apps.apple.com/us/app/enlist-iq/id6825486673
+
+## What it is
+
+Enlist IQ is an unofficial study aid for future recruits, from the first practice question to ship day. It is not affiliated with or endorsed by the U.S. military. It is not connected to the U.S. Department of Defense/War, any branch, or the official ASVAB program. Insignia pictures in the app are public-domain U.S. government images. Requirements change, so readers should confirm details with a recruiter.
+
+## ASVAB practice
+
+All 9 sections: General Science, Arithmetic Reasoning, Word Knowledge, Paragraph Comprehension, Mathematics Knowledge, Electronics Information, Auto & Shop Information, Mechanical Comprehension, and Assembling Objects.
+
+565 original practice questions. Every question is written for Enlist IQ and has a clear explanation. Each section also has study notes and flashcards. Encouraging feedback appears after every answer, right or wrong.
+
+Free version: 15 questions in each of the 9 sections, plus 1 mixed practice round per day.
+
+Keep a 7-day streak in a section to unlock 15 more questions there, again and again.
+
+## Explore all 6 branches
+
+Army, Navy, Air Force, Marine Corps, Space Force, and Coast Guard.
+
+- Missions, a day in the life, and boot camp FAQs
+- 286 jobs with civilian equivalents and ASVAB line scores
+- Pay, BAH, bonuses, and part-time options
+- Job search, branch comparison, and favorites to share with a recruiter
+
+Free version: save up to 3 favorite jobs. Premium: unlimited favorite jobs.
+
+## Job Matcher
+
+Enter line scores to see which jobs they qualify for. Premium shows all matches, adds filters, and can fill in the matcher from practice results.
+
+## Before You Ship
+
+Free for everyone, including recruits in the Delayed Entry Program (DEP). Open any branch in Explore the Branches and tap Before You Ship. 79 topics and 363 quick-check questions. Bonus XP when you ace a topic. Every topic shows its source.
+
+- General orders for the Army, Navy, Marine Corps, and Coast Guard
+- Rank insignia with pictures and a “Which rank is this?” picture quiz (Army, Marine Corps, Navy, Air Force, and Space Force), plus the Coast Guard rank structure
+- How to read job codes: Army and Marine Corps MOS, Navy ratings, Air Force AFSCs, and Space Force specialty codes (SFSCs)
+- Phonetic alphabet and military time
+- Creeds, core values, and ethos
+- Packing lists, drill and saluting, and what to expect at boot camp
+
+## Motivation
+
+Earn XP, level up, collect badges, and keep a daily streak going. Study notes, flashcards, XP, streaks, and badges are in the free version.
+
+## Free version
+
+- 15 questions in each of the 9 sections, plus 1 mixed practice round per day
+- Study notes, flashcards, XP, streaks, and badges
+- Explore the Branches and the Before You Ship study guide
+- Save up to 3 favorite jobs
+
+## Enlist IQ Premium
+
+$4.99 per month (USD; prices may vary by region). Auto-renewing monthly subscription.
+
+- All 565 practice questions, unlocked right away
+- Unlimited mixed practice, timed mode, and review of missed questions
+- Full-length 110-question timed practice test with section-by-section results
+- Study plan with a practice readiness estimate and a weekly focus on the weakest sections
+- Full Job Matcher and unlimited favorite jobs
+
+Payment is charged to the Apple ID at confirmation of purchase. The subscription renews automatically each month unless canceled at least 24 hours before the end of the current period. The account is charged for renewal within 24 hours before the current period ends. Manage or cancel anytime in Settings → [your name] → Subscriptions. If canceled, progress stays and the app goes back to the free version.
+
+## Privacy
+
+No account, no ads, and no tracking. Progress stays on the device.
+
+Full policy: https://flowery-phalange-d2d.notion.site/Enlist-IQ-Privacy-Policy-4006d487b7fb80fea09bd32980e77abb
+
+Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+## Support
+
+Questions, a wrong answer or outdated info: email appdev.supportteam@gmail.com and include the branch, topic, and what looks off.
+
+## FAQ
+
+### What is the best way to study for the ASVAB?
+
+Short, regular practice across every section works better than cramming one topic. Enlist IQ is built for that: 15 free questions in each of the 9 sections, a clear explanation after every answer, study notes, flashcards, and a daily streak. Keep a 7-day streak in a section to unlock 15 more questions there, again and again. Premium adds a study plan with a weekly focus on your weakest sections, unlimited mixed practice, and a full-length 110-question timed practice test. Practice scores, including the readiness estimate, do not predict your official ASVAB or AFQT score.
+
+### Is Enlist IQ free?
+
+Yes. The free version includes 15 questions in each of the 9 sections, one mixed practice round per day, study notes, flashcards, XP, streaks, badges, Explore the Branches, the Before You Ship study guide, and up to 3 favorite jobs. Enlist IQ Premium is an optional auto-renewing subscription for $4.99 per month (USD; prices may vary by region).
+
+### Does it cover all 9 ASVAB sections?
+
+Yes. The sections are General Science, Arithmetic Reasoning, Word Knowledge, Paragraph Comprehension, Mathematics Knowledge, Electronics Information, Auto & Shop Information, Mechanical Comprehension, and Assembling Objects. Enlist IQ has 565 original practice questions, and every question includes an explanation. The free version includes 15 questions in each section.
+
+### Can it predict my AFQT score?
+
+No. Practice scores and the readiness estimate do not predict your official ASVAB or AFQT score. Use them to decide what to practice next, and confirm requirements with your recruiter.
+
+### Is it official?
+
+No. Enlist IQ is an unofficial study aid made by independent developer Thomas Duong. It is not affiliated with or endorsed by the U.S. military, and it is not connected to the U.S. Department of Defense/War, any branch, or the official ASVAB program.
+
+### What does Premium include?
+
+Premium costs $4.99 per month (USD; prices may vary by region). It includes all 565 practice questions, unlocked right away; unlimited mixed practice, timed mode, and review of missed questions; a full-length 110-question timed practice test with section-by-section results; a study plan with a practice readiness estimate and a weekly focus on your weakest sections; and the full Job Matcher with unlimited favorite jobs.
+
+### What is Before You Ship?
+
+Before You Ship is free for everyone. It is a study guide for future recruits in the Delayed Entry Program (DEP), with 79 topics and 363 quick-check questions. Open any branch in Explore the Branches and tap Before You Ship. It includes general orders for the Army, Navy, Marine Corps, and Coast Guard; rank insignia with pictures and a “Which rank is this?” picture quiz for the Army, Marine Corps, Navy, Air Force, and Space Force, plus the Coast Guard rank structure; how to read job codes (Army and Marine Corps MOS, Navy ratings, Air Force AFSCs, and Space Force specialty codes); the phonetic alphabet and military time; creeds, core values, and ethos; packing lists, drill and saluting, and what to expect at boot camp. Every topic shows its source.
+
+### Does Enlist IQ need an account?
+
+No. There is no account, no ads, and no tracking. Your progress stays on your device.
+
+## Subscription FAQ
+
+### How do I cancel Enlist IQ Premium?
+
+You can manage or cancel your subscription anytime in Settings → [your name] → Subscriptions. The subscription renews automatically each month unless you cancel at least 24 hours before the end of the current period.
+
+### How much does Premium cost?
+
+Enlist IQ Premium is an auto-renewing monthly subscription for $4.99 per month (USD; prices may vary by region).
+
+### When am I charged?
+
+Payment is charged to your Apple ID at confirmation of purchase. Your account is charged for renewal within 24 hours before the current period ends.
+
+### What happens to my progress if I cancel?
+
+If you cancel, you keep your progress and go back to the free version.

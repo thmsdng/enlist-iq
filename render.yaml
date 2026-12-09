@@ -1,0 +1,19 @@
+# Free Render static site. No build step.
+# Do not add a catch-all rewrite to index.html. support.html, privacy.html,
+# and the other root files are real files and must be served as themselves.
+services:
+  - type: web
+    name: enlist-iq
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: DENY

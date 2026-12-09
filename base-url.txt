@@ -1,0 +1,17 @@
+# Public base URL for this site. No trailing slash.
+# Placeholder until you publish. Then replace https://example.com everywhere.
+#
+# Static HTML cannot share one variable across files, so this file is the
+# checklist. Search the project for https://example.com and update each hit:
+#   base-url.txt          (this file)
+#   robots.txt            (Sitemap directive — must be an absolute URL)
+#   sitemap.xml           (every <loc>)
+#   index.html            (canonical, og:url, og:image, twitter:image, JSON-LD)
+#   support.html          (canonical, og:url, og:image, twitter:image, JSON-LD)
+#   privacy.html          (canonical, og:url, og:image, twitter:image, JSON-LD)
+#
+# If the site lives on a subpath, include it:
+#   https://username.github.io/enlist-iq
+# Do not add a trailing slash. Page links inside the HTML stay relative.
+
+https://example.com
